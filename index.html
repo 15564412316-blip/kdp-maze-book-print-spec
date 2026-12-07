@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon KDP Maze &amp; Puzzle Book Print Spec Reference (Trim, Bleed &amp; Gutter Table)</title>
+  <meta name="description" content="Open reference chart and interactive calculator for Amazon KDP maze and activity book trim sizes, 0.125-inch bleed dimensions, alternating inner gutter margins, and printable maze density by age group." />
+  <style>
+    :root { --bg:#f5f2eb; --card:#fffdf9; --ink:#142033; --muted:#4b5563; --line:#dad3c5; --accent:#b84512; --teal:#0b6e65; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    main { max-width:920px; margin:0 auto; padding:36px 20px 64px; }
+    header { margin-bottom:28px; }
+    h1 { font-size:32px; line-height:1.15; margin:0 0 10px; }
+    h2 { font-size:21px; margin:28px 0 10px; }
+    p { color:var(--muted); margin:0 0 12px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin-bottom:20px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
+    th { background:#efeae0; }
+    .calc { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin-bottom:14px; }
+    label { display:block; font-size:13px; font-weight:600; margin-bottom:4px; }
+    select, input { width:100%; padding:8px 10px; border:1px solid #9ca3af; border-radius:8px; font-size:14px; }
+    .out { padding:12px 14px; background:#e6f5f3; border:1px solid var(--teal); border-radius:8px; font-family:ui-monospace,Menlo,monospace; font-size:13.5px; color:#0f3d38; }
+    a { color:var(--accent); font-weight:600; }
+    footer { margin-top:32px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); padding-top:16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Amazon KDP Maze &amp; Puzzle Book Print Specification Reference</h1>
+      <p>Verified trim dimensions, full-bleed math (0.125&quot; outer + top/bottom), minimum inner gutter margins by page count, and classroom-tested maze grid density guidelines for self-publishers and teachers.</p>
+    </header>
+
+    <section class="card">
+      <h2>Interactive KDP Trim &amp; Gutter Margin Calculator</h2>
+      <div class="calc">
+        <div>
+          <label for="trim">KDP Trim Size</label>
+          <select id="trim">
+            <option value="8.5x11">8.5&quot; x 11&quot; (US Letter Activity Book)</option>
+            <option value="6x9">6&quot; x 9&quot; (Travel Puzzle Book)</option>
+            <option value="8x10">8&quot; x 10&quot; (Kids Activity Book)</option>
+          </select>
+        </div>
+        <div>
+          <label for="pages">Total Interior Pages (Puzzles + Answer Keys)</label>
+          <input id="pages" type="number" min="24" max="500" value="125" />
+        </div>
+        <div>
+          <label for="bleed">Full Bleed</label>
+          <select id="bleed">
+            <option value="yes">Yes (+0.125&quot; W, +0.25&quot; H)</option>
+            <option value="no">No Bleed</option>
+          </select>
+        </div>
+      </div>
+      <div id="result" class="out"></div>
+      <p style="margin-top:12px;">Need to test live KDP alternating gutter spreads and export 300 DPI vector interiors? Try the free browser <a href="https://mazepdf.com/">MazePDF Printable Maze Generator</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Recommended Maze Grid Density &amp; Line Weight by Audience</h2>
+      <table>
+        <thead>
+          <tr><th>Audience</th><th>Grid Size</th><th>Wall Stroke (300 DPI)</th><th>Braid Loop Rate</th><th>Est. Solve Time</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Preschool &amp; Kids (Ages 4–6)</td><td>8x8 to 10x10</td><td>3.2pt – 3.8pt</td><td>0% (perfect tree)</td><td>1–2 min</td></tr>
+          <tr><td>Elementary (Grades 1–4)</td><td>14x14 to 18x18</td><td>2.4pt – 2.8pt</td><td>0% – 3%</td><td>2–4 min</td></tr>
+          <tr><td>Standard / Family</td><td>20x20 to 26x26</td><td>1.8pt – 2.2pt</td><td>4% – 8%</td><td>5–8 min</td></tr>
+          <tr><td>Adults &amp; Hard Activity Books</td><td>35x35 to 55x55</td><td>1.0pt – 1.4pt</td><td>10% – 18%</td><td>15–28 min</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;">Browse ready-to-print age-filtered sheets on <a href="https://mazepdf.com/printable-mazes/">Free Printable Mazes</a> or inspect 45x45 to 55x55 braided grids on <a href="https://mazepdf.com/hard-mazes/">Hard Printable Mazes for Adults</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>KDP Minimum Inside (Gutter) Margin Table</h2>
+      <table>
+        <thead>
+          <tr><th>Page Count</th><th>Min Inside Gutter</th><th>Min Outside Margin (No Bleed)</th><th>Min Outside Margin (Bleed)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>24 – 150 pages</td><td>0.375&quot; (0.625&quot; recommended for puzzle writing)</td><td>0.25&quot;</td><td>0.375&quot;</td></tr>
+          <tr><td>151 – 300 pages</td><td>0.5&quot; (0.625&quot; recommended)</td><td>0.25&quot;</td><td>0.375&quot;</td></tr>
+          <tr><td>301 – 500 pages</td><td>0.625&quot; (0.75&quot; recommended)</td><td>0.25&quot;</td><td>0.375&quot;</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;">For 100-puzzle books plus 25 pages of 4-up answer keys (125 pages total), a 0.625&quot; alternating inner gutter keeps puzzle corridors flat away from the paperback spine. Review commercial publishing terms on the <a href="https://mazepdf.com/commercial-license/">MazePDF Commercial License guide</a>.</p>
+    </section>
+
+    <footer>
+      Open print specification reference maintained on GitHub Pages. Updated December 2026.
+    </footer>
+  </main>
+  <script>
+    function calc() {
+      const [w, h] = document.getElementById('trim').value.split('x').map(Number);
+      const p = Math.max(24, Math.min(500, Number(document.getElementById('pages').value) || 125));
+      const bleed = document.getElementById('bleed').value === 'yes';
+      const pdfW = (w + (bleed ? 0.125 : 0)).toFixed(3);
+      const pdfH = (h + (bleed ? 0.25 : 0)).toFixed(3);
+      const minGutter = p <= 150 ? 0.375 : p <= 300 ? 0.5 : 0.625;
+      const recGutter = p <= 300 ? 0.625 : 0.75;
+      const outer = bleed ? 0.375 : 0.25;
+      document.getElementById('result').textContent =
+        `PDF Export Page Size: ${pdfW}" x ${pdfH}" (${Math.round(pdfW*300)} x ${Math.round(pdfH*300)} px @ 300 DPI) | KDP Min Gutter: ${minGutter}" (Recommended: ${recGutter}") | Outer Margin: ${outer}"`;
+    }
+    ['trim','pages','bleed'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>
